@@ -1,0 +1,19 @@
+record_id,site,billing_month,energy_kwh,cost_usd,source_system
+E-0001,Hyderabad Plant,2026-01,42000,3360,SCADA
+E-0002,Hyderabad Plant,2026-02,44500,3560,SCADA
+E-0003,Hyderabad Plant,2026-03,43800,3504,SCADA
+E-0004,Pune Site,2026-01,51000,4590,Meter
+E-0005,Pune Site,2026-02,52800,4752,Meter
+E-0006,Pune Site,2026-03,50400,4536,Meter
+E-0007,Chennai Office,2026-01,18700,1683,Meter
+E-0008,Chennai Office,2026-02,19200,1728,Meter
+E-0009,Chennai Office,2026-03,18950,1705,Meter
+E-0007,Chennai Office,2026-01,18700,1683,Meter
+E-0010,Bengaluru Office,2026-01,22400,2016,Meter
+E-0011,Bengaluru Office,2026-02,23100,2079,Meter
+E-0012,Bengaluru Office,2026-03,-2500,-225,Meter
+E-0013,Hyderabad Plant,2026-04,45100,3608,SCADA
+E-0014,Pune Site,2026-04,51900,4671,Meter
+E-0015,Chennai Office,2026-04,950000,85500,Meter
+E-0016,Bengaluru Office,2026-04,,2100,Meter
+E-0017,Hyderabad Plant,2026-05,46200,3696,SCADA
